@@ -308,15 +308,17 @@
   .hero-layout {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 4rem;
     width: 100%;
   }
-  .hero-text { flex: 1; min-width: 0; }
+  .hero-text { flex: 1; min-width: 0; max-width: 580px; }
   .hero-photo-col {
     flex-shrink: 0;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
+    margin-left: auto;
   }
   .hero-photo-wrap {
     position: relative;
